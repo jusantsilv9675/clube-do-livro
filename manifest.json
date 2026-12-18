@@ -1,0 +1,26 @@
+{
+  "name": "Páginas de Quinta — Clube do Livro",
+  "short_name": "Páginas",
+  "id": "./?source=pwa",
+  "start_url": "./index.html#ciclo",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7F5FC",
+  "theme_color": "#F7F5FC",
+  "description": "Clube do livro com spoiler gates, Meu Caderno, modo encontro, integração assistida à BibliON e sincronização online.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
